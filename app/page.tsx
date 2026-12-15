@@ -278,7 +278,7 @@ export default function Home() {
 
         <div className="social-links">
           <a
-            href="https://github.com/daudkhan06"
+            href="https://github.com/dkhan-cs"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
