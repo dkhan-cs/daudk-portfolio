@@ -69,6 +69,6 @@ Hosted on Vercel with a custom domain.
 
 ## Contact
 
-- [GitHub](https://github.com/daudkhan06)
+- [GitHub](https://github.com/dkhan-cs)
 - [LinkedIn](https://www.linkedin.com/in/daud-khan-cs/)
 - [Email](mailto:hello@daudk.me)
